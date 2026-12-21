@@ -59,9 +59,15 @@
 
 这句话我们画了七遍。写到第七遍，纸上已经有好几个「貝」了。还嫌不够，底下又添了一道大弯，免得漏出去。
 
-[![发财符七种构图的线条示意，点击看试笔笔记](research/seven.svg)](research/README.md#同一句发财画七遍)
+<p align="center">
+  <a href="research/wealth/01-flowing.png"><img src="research/wealth/01-flowing.png" width="196" alt="01 蜿蜒手书"></a>
+  <a href="research/wealth/05-vermilion.png"><img src="research/wealth/05-vermilion.png" width="113" alt="05 朱书长符"></a>
+  <a href="research/wealth/07-woodblock.png"><img src="research/wealth/07-woodblock.png" width="147" alt="07 民俗版印"></a>
+</p>
 
-上图是拆开来看笔画的结构示意。换成「我想把第一笔钱存下来」，你会先擦掉哪一笔？
+同一句「很多很多」，左边绕了好几个圈，中间恨不得一笔写到纸外，右边倒是想得周全，连兜底的都有了。
+
+[看七张原图和逐幅拆解](research/README.md#同一句发财画七遍)　·　[02 纵向叠书](research/wealth/02-stacked.png)　·　[03 双钩复文](research/wealth/03-outline.png)　·　[04 方印叠篆](research/wealth/04-seal.png)　·　[06 图文杂写](research/wealth/06-manuscript.png)
 
 ## 怎么请 AI 画一道
 
